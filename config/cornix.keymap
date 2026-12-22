@@ -535,7 +535,7 @@
 &kp TAB    &kp Q         &kp W         &kp E  &kp R  &kp T                          &kp Y      &kp U  &kp I      &kp O           &kp P           &kp BACKSPACE
 &td_0      &kp A         &kp S         &kp D  &kp F  &kp G                          &kp H      &kp J  &kp K      &kp L           &kp BACKSLASH   &kp ENTER
 &kp LSHFT  &kp Z         &kp X         &kp C  &kp V  &kp B      &kp K_MUTE  &tog 1  &kp N      &kp M  &kp COMMA  &kp DOT         &kp UP_ARROW    &kp RIGHT_SHIFT
-&kp LCTRL  &kp LEFT_GUI  &kp LEFT_ALT  &mo 6  &mo 7  &kp SPACE                      &kp RSHFT  &mo 5  &mo 8      &kp LEFT_ARROW  &kp DOWN_ARROW  &kp RIGHT_ARROW
+&kp LCTRL  &kp LEFT_GUI  &kp LEFT_ALT  &mo 6  &mo 7  &kp SPACE                      &mo 4      &mo 5  &mo 8      &kp LEFT_ARROW  &kp DOWN_ARROW  &kp RIGHT_ARROW
             >;
 
             sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN &inc_dec_kp PG_UP PG_DN>;
@@ -545,9 +545,9 @@
             display-name = "Mac1";
             bindings = <
 &kp TAB    &kp Q         &kp W         &kp E  &kp R  &kp T                          &kp Y      &kp U  &kp I      &kp O           &kp P           &kp BACKSPACE
-&kp CAPS   &kp A         &kp S         &kp D  &kp F  &kp G                          &kp H      &kp J  &kp K      &kp L           &kp BACKSLASH   &kp ENTER
+&td_0_2    &kp A         &kp S         &kp D  &kp F  &kp G                          &kp H      &kp J  &kp K      &kp L           &kp BACKSLASH   &kp ENTER
 &kp LSHFT  &kp Z         &kp X         &kp C  &kp V  &kp B      &kp K_MUTE  &tog 1  &kp N      &kp M  &kp COMMA  &kp DOT         &kp UP_ARROW    &kp RIGHT_SHIFT
-&kp LCTRL  &kp LEFT_GUI  &kp LEFT_ALT  &mo 6  &mo 7  &kp SPACE                      &kp RSHFT  &mo 5  &mo 8      &kp LEFT_ARROW  &kp DOWN_ARROW  &kp RIGHT_ARROW
+&kp LCTRL  &kp LEFT_GUI  &kp LEFT_ALT  &mo 6  &mo 7  &kp SPACE                      &mo 4      &mo 5  &mo 8      &kp LEFT_ARROW  &kp DOWN_ARROW  &kp RIGHT_ARROW
             >;
 
             sensor-bindings =
@@ -574,8 +574,8 @@
             bindings = <
 &kp BACKSPACE         &td_hwp_1     &td_hwp_2      &td_hwp_3  &none                 &none                               &none            &none  &none  &none           &none           &none
 &td_0                 &kp SQT       &td_1          &kp MINUS  &kp TILDE             &none                               &none            &none  &none  &none           &none           &none
-&mt LEFT_SHIFT ENTER  &td_hwp_0     &td_hwp_4      &none      &none                 &none                 &none  &none  &none            &none  &none  &none           &kp UP_ARROW    &kp DEL
-&kp LCTRL             &kp LEFT_GUI  &kp RIGHT_ALT  &mo 7      &mt LEFT_SHIFT SPACE  &mt LEFT_SHIFT SPACE                &kp RIGHT_SHIFT  &mo 4  &mo 8  &kp LEFT_ARROW  &kp DOWN_ARROW  &kp RIGHT_ARROW
+&mt LEFT_SHIFT ENTER  &td_hwp_0     &td_hwp_4      &none      &none                 &none                 &none  &none  &none            &none  &none  &none           &kp UP_ARROW    &kp RIGHT_SHIFT
+&kp LCTRL             &kp LEFT_GUI  &kp RIGHT_ALT  &mo 7      &mt LEFT_SHIFT SPACE  &mt LEFT_SHIFT SPACE                &mo 4            &mo 5  &mo 8  &kp LEFT_ARROW  &kp DOWN_ARROW  &kp RIGHT_ARROW
             >;
 
             sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN>;
