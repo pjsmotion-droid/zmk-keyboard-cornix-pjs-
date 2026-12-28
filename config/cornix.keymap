@@ -162,9 +162,9 @@
             compatible = "zmk,behavior-tap-dance";
             label = "TD_HWP_0";
             #binding-cells = <0>;
-            bindings = <&ht COMMA PERIOD>, <&kp SEMICOLON>;
+            bindings = <&ht KP_COMMA KP_DOT>, <&kp SEMICOLON>;
 
-            tapping-term-ms = <180>;
+            tapping-term-ms = <200>;
         };
 
         td_hwp_1: td_hwp_1 {
